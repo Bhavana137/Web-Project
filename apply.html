@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+    <link rel="stylesheet" href="apply.css">
+</head>
+<body>
+    
+
+        
+    <header>
+        <h1>Apply for a Job</h1>
+        <p>Find jobs that match your skills and apply today!</p>
+    </header>
+    <div class="job-application-form">
+        <form id="job-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+            <label for="skills">Skills (comma separated):</label>
+            <input type="text" id="skills" name="skills" placeholder="e.g., Python, JavaScript" required>
+
+            <label for="job">Job Category:</label>
+            <select id="job" name="job" required>
+                <option value="">Select a Job Category</option>
+                <option value="developer">Developer</option>
+                <option value="designer">Designer</option>
+                <option value="manager">Manager</option>
+                <option value="tester">Tester</option>
+            </select>
+
+            <button type="submit">Apply Now</button>
+        </form>
+        <div id="success-message" style="display: none;">Your application has been submitted successfully!</div>
+    </div>
+    <script src="apply.js"></script>
+</body>
+</html>

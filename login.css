@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: wheat;
+    background:url("https://th.bing.com/th/id/R.33c9d961bf32b452da4404bf06eaccb1?rik=pcP3gjvgg12bdw&riu=http%3a%2f%2fstatic1.squarespace.com%2fstatic%2f6519bc13ca4ef541967b0b2a%2f6519bc700f00733c6dc979a5%2f654008bbfcbe7012ad85cc77%2f1699639926732%2fsearching-for-a-new-job-2210x1473.jpg%3fformat%3d1500w&ehk=Ms1eLSBnkOHDyg9Iuuo5zPNV%2b6VdvaLcE%2fg2NhFhnlk%3d&risl=&pid=ImgRaw&r=");
+}
+
+.container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0px 4px 10px black;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #9c29bf;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: rgb(78, 230, 88);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+

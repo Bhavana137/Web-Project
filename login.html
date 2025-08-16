@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+    <style>
+        input[type="email"]{
+            width:300px;
+            height:10px;
+            font-size:14px;
+        }
+        input[type="password"]{
+            width:300px;
+            height:10px;
+            font-size:14px;
+        }
+        button {
+            width: 100%; 
+            max-width: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Job Board</h1>
+
+
+        <!-- Login Form -->
+        <div id="loginForm">
+            <h2>Login</h2>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <button onclick="login()">Login</button>
+            <p>Don't have an account? <a href="sign.html" onclick="toggleForm()">Sign Up</a></p>
+        </div>
+
+        <!-- Signup Form -->
+    <div id="signupForm" style="display:none;">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupName" placeholder="Enter your name" required> <!-- FIXED! Added id="signupName" -->
+    <input type="email" id="signupEmail" placeholder="Enter your email" required>
+    <input type="password" id="signupPassword" placeholder="Create a password" required>
+    <button onclick="signup()">Sign Up</button>
+    <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+
+    </div>
+
+        </div>
+
+        <!-- Job Board (hidden initially) -->
+        <div id="jobBoard" style="display:none;">
+            <h2>Welcome to the Job Board</h2>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
